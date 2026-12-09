@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INATOGEL | Template Website</title>
+<meta name="description" content="Template website INATOGEL dengan desain hitam emas, banner casino, tabel informasi, dan navigasi responsif.">
+<meta name="theme-color" content="#050505">
+<style>
+:root{--gold:#ffc629;--gold2:#ffdf70;--black:#050505;--panel:#101010;--muted:#c9c9c9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#050505;color:#fff;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,94%);margin:auto}
+header{background:#050505;border-bottom:1px solid #34302a;position:sticky;top:0;z-index:20}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:clamp(21px,3vw,31px);font-weight:1000;font-style:italic;letter-spacing:-1.5px;color:#fff;text-shadow:0 2px 8px #e9a900}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:clamp(12px,2.5vw,32px);align-items:center;font-size:14px;font-weight:700}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(#ffe16a,#e99b00);color:#160f00;border:1px solid #ffdb54;border-radius:9px;padding:12px 20px;font-weight:900;box-shadow:0 0 18px #ffba2530}
+.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.mobile-menu{display:none}
+.hero{min-height:475px;display:flex;align-items:center;position:relative;overflow:hidden;background:#09030e url("assets/hero-casino.jpg") center/cover no-repeat;border-bottom:2px solid #8b5b00}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.72) 44%,rgba(0,0,0,.08) 100%)}
+.hero-content{position:relative;z-index:1;padding:48px 0;max-width:680px}
+.pill{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:9px 17px;color:var(--gold2);font-weight:800;background:#090909a8}
+.hero h1{font-size:clamp(42px,7vw,82px);line-height:.98;margin:20px 0 12px;letter-spacing:-3px;font-weight:1000;font-style:italic;text-shadow:0 4px 20px #000}
+.hero h1 span{color:var(--gold)}
+.hero h2{font-size:clamp(23px,3.5vw,39px);margin:0 0 14px;font-style:italic}
+.hero h2 span{color:var(--gold)}
+.hero p{font-size:clamp(15px,2vw,19px);color:#eee;line-height:1.5;margin:0 0 26px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn.dark{background:#080808;color:#fff;border:1px solid var(--gold);box-shadow:none}
+section{padding:35px 0}
+.section-title{text-align:center;margin:0 auto 22px;color:var(--gold);font-size:clamp(22px,3vw,30px);font-weight:1000;text-transform:uppercase;text-shadow:0 0 14px #ffb00055}
+.results{border:2px solid #b78315;border-radius:14px;overflow:hidden;box-shadow:0 0 20px #ffba2422}
+table{width:100%;border-collapse:collapse;text-align:center}
+th{background:linear-gradient(#4b3300,#211800);color:#fff0b2;padding:13px 8px;font-size:16px}
+td{padding:9px 8px;background:#101010;border-top:1px solid #272727;font-weight:700}
+tr:nth-child(even) td{background:#1b1b1b}
+.sample-note{text-align:center;color:#bdbdbd;font-size:11px;margin:10px 0 0}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.feature{border:1px solid var(--gold);border-radius:14px;background:linear-gradient(145deg,#111,#050505);min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;box-shadow:inset 0 0 18px #e7a60012}
+.feature .ico{font-size:32px;color:var(--gold);margin-bottom:7px}
+.feature strong{font-size:16px;line-height:1.35}
+.promo{padding:0;border-top:2px solid #6d4300;border-bottom:2px solid #6d4300}
+.promo img{display:block;width:100%;height:auto}
+footer{padding:24px 0 18px;background:#050505;border-top:1px solid #302719}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footnav{display:flex;gap:12px;flex-wrap:wrap;color:#ddd;font-size:13px}
+.social{display:flex;gap:10px}
+.social a{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#161616;border:1px solid #555;font-weight:bold}
+.copy{text-align:center;border-top:1px solid #222;margin-top:18px;padding-top:14px;color:#aaa;font-size:12px}
+@media(max-width:760px){
+ .nav{height:auto;min-height:68px;flex-wrap:wrap;padding:12px 0}
+ nav{order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:10px 18px;font-size:12px}
+ .nav>.btn{padding:9px 12px;font-size:12px}
+ .hero{min-height:450px;background-position:60% center}
+ .hero:before{background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.72))}
+ .hero-content{padding:42px 0}
+ .features{grid-template-columns:repeat(2,1fr);gap:10px}
+ th,td{font-size:12px;padding:9px 4px}
+ .feature{min-height:105px}.feature strong{font-size:13px}
+}
+@media(max-width:420px){.hero h1{letter-spacing:-2px}.actions .btn{width:100%}.foot{justify-content:center;text-align:center}.footnav{justify-content:center}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#" aria-label="INATOGEL beranda">♛ INA<span>TOGEL</span></a>
+  <nav aria-label="Navigasi utama">
+   <!-- EDIT LINK: ganti href="#" dengan URL halaman tujuan -->
+   <a href="#">Home</a><a href="#">Result</a><a href="#">Data Togel</a><a href="#">Bantuan</a><a href="#">Promo</a><a href="#">Live Draw</a>
+  </nav>
+  <!-- EDIT LINK: masukkan URL pendaftaran -->
+  <a class="btn" href="#">♟ Daftar Sekarang</a>
+ </div>
+</header>
+
+<main>
+ <section class="hero" id="home">
+  <div class="wrap hero-content">
+   <span class="pill">♛ Situs Togel Online</span>
+   <h1>INA<span>TOGEL</span></h1>
+   <h2>Main Aman, <span>Menang Maksimal!</span></h2>
+   <p>Informasi pasaran, jadwal, dan layanan dalam satu tampilan yang mudah diakses.</p>
+   <div class="actions">
+    <!-- EDIT LINK: masukkan URL pendaftaran -->
+    <a class="btn" href="#">DAFTAR SEKARANG&nbsp; ›</a>
+    <!-- EDIT LINK: masukkan URL login -->
+    <a class="btn dark" href="#">♙ LOGIN</a>
+   </div>
+  </div>
+ </section>
+
+ <section id="result">
+  <div class="wrap">
+   <h2 class="section-title">🏆 Informasi Result</h2>
+   <div class="results">
+    <table>
+     <thead><tr><th>Pasaran</th><th>Tanggal</th><th>Result</th><th>Shio</th></tr></thead>
+     <tbody>
+      <!-- EDIT DATA: ganti contoh di bawah dengan data resmi dan terverifikasi -->
+      <tr><td>Singapore</td><td>—</td><td>— — — — — —</td><td>—</td></tr>
+      <tr><td>Hongkong</td><td>—</td><td>— — — — — —</td><td>—</td></tr>
+      <tr><td>Sydney</td><td>—</td><td>— — — — — —</td><td>—</td></tr>
+      <tr><td>Taiwan</td><td>—</td><td>— — — — — —</td><td>—</td></tr>
+      <tr><td>Japan</td><td>—</td><td>— — — — — —</td><td>—</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <p class="sample-note">Area tabel ini merupakan placeholder. Isi hanya dengan informasi yang benar, resmi, dan telah diverifikasi.</p>
+
+   <div class="features">
+    <div class="feature"><div class="ico">🛡</div><strong>Informasi<br>Transparan</strong></div>
+    <div class="feature"><div class="ico">⚡</div><strong>Akses<br>Praktis</strong></div>
+    <div class="feature"><div class="ico">🎧</div><strong>Informasi<br>Bantuan</strong></div>
+    <div class="feature"><div class="ico">🎁</div><strong>Info &amp; Pengumuman<br>Terbaru</strong></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="promo" id="promo">
+  <div class="wrap" style="width:100%">
+   <img src="assets/promo-banner.jpg" alt="Banner promosi INATOGEL - edit materi promosi sebelum dipublikasikan">
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <a class="brand" href="#">♛ INA<span>TOGEL</span></a>
+   <div class="footnav">
+    <!-- EDIT LINK: isi URL halaman masing-masing -->
+    <a href="#">Home</a><span>|</span><a href="#">Result</a><span>|</span><a href="#">Data Togel</a><span>|</span><a href="#">Promo</a><span>|</span><a href="#">Bantuan</a><span>|</span><a href="#">Live Draw</a>
+   </div>
+   <div class="social">
+    <!-- EDIT LINK: isi URL akun sosial resmi -->
+    <a href="#" aria-label="WhatsApp">W</a><a href="#" aria-label="Telegram">T</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Facebook">f</a>
+   </div>
+  </div>
+  <div class="copy">© <span id="year">2026</span> INATOGEL. All Rights Reserved.</div>
+ </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
